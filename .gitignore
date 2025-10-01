@@ -1,0 +1,5 @@
+.idea
+*.cpp
+*.h
+*.db
+__pycache__
